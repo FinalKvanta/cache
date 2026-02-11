@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Cache1.Products/Cache1.Products.csproj" />
+  <Project Path="Cache2.Customers/Cache2.Customers.csproj" />
+</Solution>
